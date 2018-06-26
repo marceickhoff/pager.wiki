@@ -77,19 +77,19 @@ You are encouraged to use the Config Manager for your own extensions.
 
 The Content Manager `Content` is responsible for page content.
 
-The content file will always be parsed **before** the template. This enables you to add assets and configurations and even change the template inside the content file.
+The content file will always be parsed **before** the template. This enables you to add assets and configurations and even change or disable the template inside the content file. The output of the content file will be caught in a buffer and can be retrieved by using the `get()` method.
 
 ## Examples
 
 ```php
-// Get the page file based on the request and the localization
-Content::file(); // E.g. "pages/en/index.php"
-
 // Overrides the page file that will be included (has to be called before build() to take effect)
 Content::set('pages/en/something-else.php');
 
 // Returns the content of the page file
 Content::get(); // E.g. "<main><h1>Hello World!</h1></main>"
+
+// Get the page file based on the request and the localization
+Content::file(); // E.g. "pages/en/index.php"
 ```
 
 # Localization
