@@ -18,7 +18,7 @@ Assets::add('<link rel="stylesheet" href="/theme/css/additional.css">');
 Assets::add('<script type="text/javascript" src="specific.js"></script>', 'foot');
 ```
 
-Use these methods in your template (or wherever you want to embed scripts):
+Use the `get()` method in your template (or wherever you want to embed scripts):
 
 ```html
 <head>
