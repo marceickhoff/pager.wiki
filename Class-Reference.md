@@ -86,7 +86,7 @@ Content::file(); // E.g. "pages/en/index.php"
 // Overrides the page file that will be included (has to be called before build() to take effect)
 Content::set('pages/en/something-else.php');
 
-// Gets the content of the page file
+// Returns the content of the page file
 Content::get(); // E.g. "<main><h1>Hello World!</h1></main>"
 ```
 
