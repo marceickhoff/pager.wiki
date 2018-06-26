@@ -77,6 +77,8 @@ You are encouraged to use the Config Manager for your own extensions.
 
 The Content Manager `Content` is responsible for page content.
 
+The content file will always be parsed **before** the template. This enables you to add assets and configurations and even change the template inside the content file.
+
 ## Examples
 
 ```php
