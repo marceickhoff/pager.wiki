@@ -164,7 +164,7 @@ If the request ends with a slash like `https://domain.tld/some/request/` the req
 
 If a page is requested but only a accordingly named directory exists it becomes the directory (and vice versa). That means that `https://domain.tld/some/request` becomes `some/request/index` if only a directory named `request` exists but not a page.
 
-## Example
+## Examples
 
 ```php
 // Get the current request as an array and override localization if appropriate
