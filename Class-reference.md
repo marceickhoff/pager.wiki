@@ -101,7 +101,7 @@ The `Accept-Language` header usually contains something like `de-DE, de;q=0.9, e
 ## Supporting multiple languages
 
 To support different languages on your website you need to create according subdirectories in your `/content/pages` directory.
-Name these according to [RFC 5646](https://gist.github.com/msikma/8912e62ed866778ff8cd) (e.g. `de` for German or `en-GB` for British English). You can (but don't have to) specify a region to provide different content based on a user's region. The Localization manager will negotiate the best fitting localization. If nothing can be found, it will use the default localization set in the configuration. If your default language is not English you should consider to offer a way so that the user can manually select the best fitting localization in this case.
+Name these according to [RFC 5646](https://gist.github.com/msikma/8912e62ed866778ff8cd) (e.g. `de` for German or `en-GB` for British English). You can (but don't have to) specify a region to provide different content based on a user's region. The Localization manager will negotiate the best fitting localization. If nothing can be found, it will use the default localization set in the configuration. If your website's default language is not English you should consider offering a way so that users can manually select the best fitting localization.
 
 ## Examples
 
