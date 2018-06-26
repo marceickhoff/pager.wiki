@@ -4,7 +4,7 @@ Use the Asset Manager `Assets` if you want to embed certain assets like styleshe
 
 Where you store your assets is up to you. Pager doesn't enforce a specific project structure.
 
-Assets always belong to a certain **section**. Use sections to control where your assets are embedded. There are no predefined sections. If you don't specify a section when you `add()` an asset it will default to `head`. It is good pratice to support `head` and `foot` sections in your template.
+Assets always belong to a certain **section**. Use sections to control where your assets are embedded. There are no predefined sections. If you don't specify a section when you `add()` an asset it will default to `head`. It is good practice to support `head` and `foot` sections in your template.
 
 ## Examples
 
