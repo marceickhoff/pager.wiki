@@ -23,12 +23,12 @@ Use the `get()` method in your template (or wherever you want to embed scripts):
 ```html
 <head>
     ...
-    <!-- Prints all assets for "head" section-->
+    <!-- Assets in "head" section -->
     <?php echo Assets::get('head'); ?>
 </head>
 <body>
     ...
-    <!-- Prints all assets for "foot" section-->
+    <!-- Assets in "foot" section -->
     <?php echo Assets::get('foot'); ?>
 </body>
 ```
