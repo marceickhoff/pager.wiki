@@ -180,7 +180,7 @@ Work in progress.
 
 # Template
 
-The Template Manager `Template` is responsible for creating templates. A template is part of a theme and controls the arrangement of different template parts. You can have multiple templates available but use one at a time. Templates live iside the `/themes` directory and can be named however you want.
+The Template Manager `Template` is responsible for creating templates. A template is part of a theme and controls the arrangement of different template parts. You can have multiple templates available but only use one at a time. Templates live iside the `/themes` directory and can be named however you want.
 
 The `build()` method is also the entry point to the framework and is called in the main `index.php` file.
 
