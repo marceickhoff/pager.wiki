@@ -192,7 +192,7 @@ The `build()` method is also the entry point to the framework and is called in t
 // Includes all relevant _defaults.php files and the template file
 Template::build();
 
-// Sets a template to "default"
+// Sets the template to "default"
 Template::set('default');
 
 // Checks if a template is set
